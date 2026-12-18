@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+  <html lang="vi">
+  <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hoang Dang BDS Automation</title>
+<style>
+  :root{--bg:#0f1115;--card:#171a21;--text:#e8eaed;--muted:#9aa0a8;--accent:#f5c518;--border:#262a33;}
+    *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.65;}
+  header{padding:48px 24px 24px;text-align:center;border-bottom:1px solid var(--border);}
+  header h1{margin:0 0 8px;font-size:1.8rem;}
+  header p{color:var(--muted);margin:0;}
+  nav{display:flex;justify-content:center;gap:8px;padding:16px;flex-wrap:wrap;position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10;}
+  nav a{color:var(--text);text-decoration:none;padding:8px 16px;border-radius:999px;border:1px solid var(--border);font-size:0.9rem;}
+  nav a:hover{border-color:var(--accent);color:var(--accent);}
+  main{max-width:760px;margin:0 auto;padding:24px;}
+  section{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:28px;margin-bottom:24px;scroll-margin-top:72px;}
+  section h2{margin-top:0;color:var(--accent);font-size:1.3rem;}
+  section h3{font-size:1.05rem;margin-bottom:6px;}
+  ul{padding-left:20px;}
+      li{margin-bottom:6px;}
+      .muted{color:var(--muted);font-size:0.9rem;}
+  code{background:#0000003a;padding:2px 6px;border-radius:4px;font-size:0.85em;}
+  footer{text-align:center;color:var(--muted);font-size:0.85rem;padding:32px 16px 48px;}
+</style>
+  </head>
+  <body>
+  <header>
+    <h1>Hoang Dang BDS Automation</h1>
+  <p>Cong cu ca nhan tu dong hoa viec dang video bat dong san len YouTube</p>
+  </header>
+  <nav>
+    <a href="#home">Gioi thieu</a>
+    <a href="#privacy">Chinh sach quyen rieng tu</a>
+  <a href="#terms">Dieu khoan dich vu</a>
+  </nav>
+  <main>
+    <section id="home">
+      <h2>Gioi thieu</h2>
+      <p><strong>Hoang Dang BDS Automation</strong> la mot cong cu noi bo, phuc vu rieng cho viec quan ly va dang tai video bat dong san (nha dat khu vuc Nha Trang - Khanh Hoa) len kenh YouTube ca nhan cua chu so huu ung dung nay.</p>
+    <p>Ung dung su dung YouTube Data API v3 de tu dong tai video, dat anh thumbnail va quan ly binh luan tren <strong>chinh kenh YouTube cua chu ung dung</strong>, thay cho thao tac thu cong lap di lap lai qua giao dien web moi khi co video moi.</p>
+    <p>Day khong phai la mot san pham/dich vu cong khai cho ben thu ba su dung. Ung dung chi duoc van hanh boi mot ca nhan (chu kenh), cho chinh kenh cua nguoi do.</p>
+  </section>
+  <section id="privacy">
+    <h2>Chinh sach quyen rieng tu</h2>
+    <p class="muted">Cap nhat lan cuoi: 2026-12-18</p>
+    <h3>1. Pham vi ap dung</h3>
+      <p>Chinh sach nay ap dung cho ung dung <strong>Hoang Dang BDS Automation</strong> khi ket noi voi Google API (YouTube Data API v3) thong qua giao thuc OAuth 2.0.</p>
+    <h3>2. Du lieu duoc truy cap</h3>
+    <p>Ung dung yeu cau cac quyen (scope) sau tren tai khoan Google cua chinh chu ung dung:</p>
+    <ul>
+      <li><code>youtube.upload</code> - de tai video moi len kenh YouTube cua chu ung dung.</li>
+      <li><code>youtube.force-ssl</code> - de quan ly video, binh luan va cai dat kenh cua chinh chu ung dung (vi du: dat thumbnail, chinh danh muc/tag, dang binh luan tra loi khan gia).</li>
+    </ul>
+    <h3>3. Cach du lieu duoc su dung</h3>
+    <p>Du lieu lay duoc qua cac quyen tren (thong tin video, kenh, binh luan) chi duoc dung de thuc hien dung thao tac ma chu ung dung yeu cau (dang video, cap nhat thumbnail, tra loi binh luan) - dien ra hoan toan tren may tinh ca nhan cua chu ung dung.</p>
+    <h3>4. Chia se du lieu</h3>
+    <p>Ung dung <strong>khong chia se, ban, hay chuyen giao</strong> bat ky du lieu nao lay duoc tu Google API cho ben thu ba. Khong co may chu trung gian nao luu tru du lieu nay - moi xu ly dien ra cuc bo, token truy cap duoc luu tru voi quyen truy cap gioi han (chmod 600) tren may ca nhan cua chu ung dung.</p>
+    <h3>5. Du lieu cua nguoi xem/binh luan</h3>
+    <p>Ung dung khong thu thap, luu tru lau dai hay xu ly du lieu ca nhan cua nguoi xem video hay nguoi binh luan ngoai nhung gi YouTube API tra ve cong khai de phuc vu viec tra loi binh luan (ten hien thi cong khai, noi dung binh luan cong khai).</p>
+    <h3>6. Luu tru va bao mat</h3>
+    <p>Token truy cap (access/refresh token) duoc luu tren may ca nhan cua chu ung dung, khong dong bo len bat ky dich vu dam may cong cong nao, va co the bi thu hoi bat cu luc nao qua trang quan ly quyen truy cap cua Google Account.</p>
+    <h3>7. Lien he</h3>
+    <p>Moi cau hoi ve chinh sach nay xin lien he: <code>jonynguyen491@gmail.com</code></p>
+  </section>
+  <section id="terms">
+    <h2>Dieu khoan dich vu</h2>
+    <p class="muted">Cap nhat lan cuoi: 2026-12-18</p>
+    <h3>1. Ban chat ung dung</h3>
+    <p>Day la cong cu tu dong hoa ca nhan, khong phai dich vu thuong mai cung cap cho cong chung. Ung dung duoc mot ca nhan xay dung va van hanh rieng cho hoat dong dang noi dung cua chinh nguoi do len kenh YouTube cua ho.</p>
+    <h3>2. Pham vi su dung</h3>
+    <p>Ung dung chi duoc ket noi va su dung boi chu so huu (chu kenh YouTube lien ket). Khong co tai khoan nguoi dung thu ba nao khac duoc cap quyen su dung ung dung nay.</p>
+    <h3>3. Khong bao dam</h3>
+    <p>Ung dung duoc cung cap "nguyen trang", khong co bao dam ve tinh san sang hay khong co loi. Chu ung dung chiu trach nhiem cho moi noi dung duoc dang tai thong qua ung dung.</p>
+    <h3>4. Thay doi dieu khoan</h3>
+    <p>Dieu khoan nay co the duoc cap nhat khi ung dung thay doi pham vi su dung. Phien ban moi nhat luon duoc dang tai chinh trang nay.</p>
+    <h3>5. Lien he</h3>
+    <p>Moi cau hoi xin lien he: <code>jonynguyen491@gmail.com</code></p>
+  </section>
+</main>
+<footer>Hoang Dang BDS Automation - cong cu noi bo, khong phai san pham cong khai.</footer>
+</body>
+</html>
